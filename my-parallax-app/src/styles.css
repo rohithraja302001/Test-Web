@@ -1,0 +1,68 @@
+:root {
+  --gold: #c59a2a;
+  --black: #000;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  position: relative;
+  height: 200vh; /* page scroll height */
+  overflow-x: hidden;
+}
+
+/* MOVING BACKGROUND */
+.bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff");
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+  will-change: transform;
+}
+
+/* FIXED LOGO NEVER MOVES */
+.logo-fixed {
+  position: fixed;
+  top: 10%; /* quarter top area */
+  width: 100%;
+  text-align: center;
+  z-index: 10;
+}
+
+.logo {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 5rem;
+  font-weight: 600;
+  color: var(--black);
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.subtext {
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.25em;
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+}
+
+/* CONTENT STARTS BELOW */
+.content {
+  margin-top: 60vh;
+  padding: 2rem;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  width: min(90%, 600px);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: sans-serif;
+}
